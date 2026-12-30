@@ -1,0 +1,1 @@
+Place the original blackboard or handwritten note photos here, grouped in folders by note ID. Add each image path and optional caption under the note’s "originals" array in content.js. Do not include images you do not have permission to publish.

@@ -1,0 +1,104 @@
+[
+  {
+    "path": "assets/original-notes/fourier-analysis/pdf/convolution-parseval-plancherel-theorem.pdf",
+    "parts": [
+      ".deployment/chunks/7b3b95e3b35a616165dd/000.part",
+      ".deployment/chunks/7b3b95e3b35a616165dd/001.part",
+      ".deployment/chunks/7b3b95e3b35a616165dd/002.part",
+      ".deployment/chunks/7b3b95e3b35a616165dd/003.part"
+    ],
+    "sha256": "85854bdad9c75fa36a9cf181c9aea898ff8545da1d91f6e9773c41feaa1908fa"
+  },
+  {
+    "path": "assets/original-notes/fourier-analysis/pdf/heisenberg-up-derivation.pdf",
+    "parts": [
+      ".deployment/chunks/7373de886abe8ea39233/000.part",
+      ".deployment/chunks/7373de886abe8ea39233/001.part"
+    ],
+    "sha256": "d5c969cf28fb0dd8d658f93673c8b75cd00bf73160baab97882c1f70576bcc65"
+  },
+  {
+    "path": "assets/original-notes/general-relativity/pdf/diff-geometry-review.pdf",
+    "parts": [
+      ".deployment/chunks/2d421217bd69eeb7727e/000.part",
+      ".deployment/chunks/2d421217bd69eeb7727e/001.part",
+      ".deployment/chunks/2d421217bd69eeb7727e/002.part",
+      ".deployment/chunks/2d421217bd69eeb7727e/003.part",
+      ".deployment/chunks/2d421217bd69eeb7727e/004.part",
+      ".deployment/chunks/2d421217bd69eeb7727e/005.part",
+      ".deployment/chunks/2d421217bd69eeb7727e/006.part"
+    ],
+    "sha256": "f1b225594dec6aa8cf485bed38a251bb2e85f52e3846d76bcf8ede860e529c77"
+  },
+  {
+    "path": "assets/original-notes/general-relativity/pdf/gravitational-wave.pdf",
+    "parts": [
+      ".deployment/chunks/b359b311d443e697c6e3/000.part",
+      ".deployment/chunks/b359b311d443e697c6e3/001.part",
+      ".deployment/chunks/b359b311d443e697c6e3/002.part",
+      ".deployment/chunks/b359b311d443e697c6e3/003.part",
+      ".deployment/chunks/b359b311d443e697c6e3/004.part",
+      ".deployment/chunks/b359b311d443e697c6e3/005.part"
+    ],
+    "sha256": "4c63c6f7b811f6f0349e69820ab0dae0bc11c6afd634bae4b5435c95a01ad8d4"
+  },
+  {
+    "path": "assets/original-notes/general-relativity/pdf/lorentz-transformations.pdf",
+    "parts": [
+      ".deployment/chunks/b2e4c515791fbb34d5d4/000.part",
+      ".deployment/chunks/b2e4c515791fbb34d5d4/001.part",
+      ".deployment/chunks/b2e4c515791fbb34d5d4/002.part",
+      ".deployment/chunks/b2e4c515791fbb34d5d4/003.part",
+      ".deployment/chunks/b2e4c515791fbb34d5d4/004.part"
+    ],
+    "sha256": "3d656a6f82e8b9a4d8ca46603192d92e6c5d7f643d920d473cfc8f28c15894a8"
+  },
+  {
+    "path": "assets/original-notes/general-relativity/pdf/relativistic-mechanics.pdf",
+    "parts": [
+      ".deployment/chunks/0037c09f6e0c325c8259/000.part",
+      ".deployment/chunks/0037c09f6e0c325c8259/001.part",
+      ".deployment/chunks/0037c09f6e0c325c8259/002.part",
+      ".deployment/chunks/0037c09f6e0c325c8259/003.part",
+      ".deployment/chunks/0037c09f6e0c325c8259/004.part",
+      ".deployment/chunks/0037c09f6e0c325c8259/005.part"
+    ],
+    "sha256": "f91beef67355ee57ed1d97e5071a2ed125c6cf532a15f928da5f43a2b330edfe"
+  },
+  {
+    "path": "assets/original-notes/general-relativity/pdf/special-relativity.pdf",
+    "parts": [
+      ".deployment/chunks/402d1316c78b47376781/000.part",
+      ".deployment/chunks/402d1316c78b47376781/001.part",
+      ".deployment/chunks/402d1316c78b47376781/002.part",
+      ".deployment/chunks/402d1316c78b47376781/003.part",
+      ".deployment/chunks/402d1316c78b47376781/004.part",
+      ".deployment/chunks/402d1316c78b47376781/005.part",
+      ".deployment/chunks/402d1316c78b47376781/006.part",
+      ".deployment/chunks/402d1316c78b47376781/007.part",
+      ".deployment/chunks/402d1316c78b47376781/008.part"
+    ],
+    "sha256": "50c8e3341d861fef596a7f4588b1dd1655018f3e08fa9542151ee7731c24be16"
+  },
+  {
+    "path": "assets/original-notes/point-set-topology/pdf/diff-geometry-review.pdf",
+    "parts": [
+      ".deployment/chunks/b798d02f93eebcbffc75/000.part",
+      ".deployment/chunks/b798d02f93eebcbffc75/001.part",
+      ".deployment/chunks/b798d02f93eebcbffc75/002.part",
+      ".deployment/chunks/b798d02f93eebcbffc75/003.part",
+      ".deployment/chunks/b798d02f93eebcbffc75/004.part",
+      ".deployment/chunks/b798d02f93eebcbffc75/005.part",
+      ".deployment/chunks/b798d02f93eebcbffc75/006.part"
+    ],
+    "sha256": "3957cc94a77c8d719dfe3edb47d03d008c320cd58b84655d538fbd544ac7dbde"
+  },
+  {
+    "path": "assets/papers/The_Euler_Arnold_Equation.pdf",
+    "parts": [
+      ".deployment/chunks/942b7a1a355a91a77ead/000.part",
+      ".deployment/chunks/942b7a1a355a91a77ead/001.part"
+    ],
+    "sha256": "10b2ac785d8987edaf2976783424f1f3b1abc87d86a7a8f6b34b19683d4d13fc"
+  }
+]
