@@ -86,16 +86,6 @@ window.SITE_CONTENT = {
   ],
   "projects": [
     {
-      "title": "Geometry and Topology of Smooth Manifolds",
-      "type": "Independent study",
-      "date": "2026",
-      "group": "Projects",
-      "mentor": "Prof. Jonathan Pakianathan",
-      "area": "University of Rochester",
-      "description": "Studied smooth and Riemannian manifolds, covariant derivatives, parallel transport, and geodesics, with applications to general relativity.",
-      "id": "smooth-manifolds-independent-study"
-    },
-    {
       "title": "Numerical Methods for Partial Differential Equations",
       "type": "Computational project",
       "date": "Fall 2026",
@@ -103,20 +93,6 @@ window.SITE_CONTENT = {
       "area": "MATH 281 · Applied Boundary Value Problems",
       "description": "Modeled advection, diffusion, heat, and Burgers’ equations using finite-difference and Fourier spectral methods; investigated numerical accuracy, stability, spectra, and energy evolution in Python.",
       "id": "numerical-pde"
-    },
-    {
-      "title": "Muscle-inspired CNT orientation architectures",
-      "type": "Research project",
-      "area": "Applied mathematics & biomimetic materials",
-      "description": "Investigating how spatially varying carbon nanotube alignment influences electrical transport and deformation sensing in biomimetic artificial muscles.",
-      "detail": "The research question is whether differently aligned regions of carbon nanotubes can be deliberately arranged to improve the accuracy of proprioceptive sensing in an artificial muscle designed for index finger rehabilitation.",
-      "objectives": [
-        "Computationally investigate how different CNT alignment architectures influence electrical transport, deformation sensing, and movement estimation.",
-        "Explore whether an optimized spatial architecture improves closed-loop artificial muscle sensing."
-      ],
-      "mentor": "Kanika Vats",
-      "id": "cnt-orientation",
-      "group": "Projects"
     }
   ],
   "labReports": [],
