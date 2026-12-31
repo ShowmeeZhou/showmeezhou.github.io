@@ -4,7 +4,6 @@
   const profile = data.profile;
   const navigation = [
     ["papers", "Papers & Talks"],
-    ["projects", "Projects"],
     ["notes", "Notes"],
     ["beyond-numbers", "Beyond Numbers", true],
     ["cv", "CV", true]
@@ -92,9 +91,6 @@
       researchWork.length ? documentGroup("Research", researchWork) : null,
       expositoryWork.length ? documentGroup("Expository", expositoryWork) : null,
       !data.papersAndTalks.length ? para("Papers and talks will be added here.", "empty") : null
-    ]));
-    container.append(indexSection("projects", "Projects", [
-      data.projects.length ? group("Academic projects", data.projects) : null
     ]));
     const notes = [...data.notes].sort((a, b) => a.title.localeCompare(b.title, "en"));
     container.append(indexSection("notes", "Notes", notes.length ? notes.map(noteRow) : [para("Notes coming soon.", "empty")], "notes-list"));

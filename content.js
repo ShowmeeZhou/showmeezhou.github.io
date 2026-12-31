@@ -83,17 +83,6 @@ window.SITE_CONTENT = {
       "preview": "assets/previews/On_the_Modal_Ontological_Argument_and_its_Symmetry_Problem.jpg"
     }
   ],
-  "projects": [
-    {
-      "title": "Numerical Methods for Partial Differential Equations",
-      "type": "Computational project",
-      "date": "Fall 2026",
-      "group": "Projects",
-      "area": "MATH 281 · Applied Boundary Value Problems",
-      "description": "Modeled advection, diffusion, heat, and Burgers’ equations using finite-difference and Fourier spectral methods; investigated numerical accuracy, stability, spectra, and energy evolution in Python.",
-      "id": "numerical-pde"
-    }
-  ],
   "notes": [
     {
       "id": "multivariable-analysis",

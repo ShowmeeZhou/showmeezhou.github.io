@@ -323,9 +323,8 @@ h1 { font-size: clamp(36px, 5vw, 48px); letter-spacing: -.032em; }
   }
   #top::after { --math-drawing: url("assets/illustrations/saddle.svg"); top: 50%; bottom: auto; transform: translateY(-50%); }
   #papers::before { --math-drawing: url("assets/illustrations/torus.svg"); top: 20px; }
-  #projects::after { --math-drawing: url("assets/illustrations/klein-bottle.svg"); }
   #notes::before { --math-drawing: url("assets/illustrations/sphere.svg"); top: 15%; }
-  #notes::after { --math-drawing: url("assets/illustrations/saddle.svg"); bottom: 12%; }
+  #notes::after { --math-drawing: url("assets/illustrations/klein-bottle.svg"); bottom: 12%; }
   #beyond-numbers::before { --math-drawing: url("assets/illustrations/helix.svg"); top: auto; bottom: 0; }
   :root[data-theme="dark"] body[data-page="home"] :is(.hero, .index-section)::before,
   :root[data-theme="dark"] body[data-page="home"] :is(.hero, .index-section)::after { opacity: .35; }
@@ -351,4 +350,14 @@ img.portrait { filter: saturate(.68); filter: url("assets/portrait-tone.svg#neut
 @media (min-width: 820px) {
   body[data-page="home"] :is(#papers, #beyond-numbers)::before { opacity: .20; }
   :root[data-theme="dark"] body[data-page="home"] :is(#papers, #beyond-numbers)::before { opacity: .25; }
+}
+
+/* Keep the masthead name aligned with the content, while moving the nav right. */
+@media (min-width: 821px) {
+  .site-header .header-inner {
+    width: auto;
+    margin-left: max(32px, calc((100% - 1000px) / 2));
+    margin-right: max(32px, calc((100% - 1160px) / 2));
+  }
+  .site-header .nav { justify-content: flex-end; }
 }
