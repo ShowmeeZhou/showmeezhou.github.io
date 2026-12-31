@@ -302,19 +302,20 @@ h1 { font-size: clamp(36px, 5vw, 48px); letter-spacing: -.032em; }
   body[data-page="home"] :is(.hero, .index-section)::after {
     content: "";
     position: absolute;
-    width: min(220px, calc((100vw - 1040px) / 2));
+    --drawing-base: min(220px, calc((100vw - 1040px) / 2));
+    width: calc(var(--drawing-base) * 3);
     aspect-ratio: 6 / 5;
     background: var(--math-drawing, none) no-repeat center / contain;
-    opacity: .32;
+    opacity: .19;
     pointer-events: none;
     z-index: -1;
   }
   body[data-page="home"] :is(.hero, .index-section)::before {
-    right: calc(100% + 10px);
+    right: calc(100% + 10px - var(--drawing-base) * 2);
     top: 25px;
   }
   body[data-page="home"] :is(.hero, .index-section)::after {
-    left: calc(100% + 10px);
+    left: calc(100% + 10px - var(--drawing-base) * 2);
     bottom: 15px;
   }
   #top::after { --math-drawing: url("assets/illustrations/saddle.svg"); bottom: 35px; }
@@ -325,5 +326,5 @@ h1 { font-size: clamp(36px, 5vw, 48px); letter-spacing: -.032em; }
   #notes::after { --math-drawing: url("assets/illustrations/saddle.svg"); bottom: 12%; }
   #beyond-numbers::before { --math-drawing: url("assets/illustrations/contours.svg"); top: auto; bottom: 0; }
   :root[data-theme="dark"] body[data-page="home"] :is(.hero, .index-section)::before,
-  :root[data-theme="dark"] body[data-page="home"] :is(.hero, .index-section)::after { opacity: .40; }
+  :root[data-theme="dark"] body[data-page="home"] :is(.hero, .index-section)::after { opacity: .25; }
 }
