@@ -70,10 +70,11 @@
       return make("div", {class: "portrait portrait-placeholder", role: "img", "aria-label": "Portrait placeholder"}, "Portrait");
     }
     const img = make("img", {class: "portrait", src: profile.photo, alt: "Portrait of " + profile.name, width: 190, height: 238});
+    const photoLink = make("a", {href: profile.photo, target: "_blank", rel: "noopener", style: "justify-self: start", "aria-label": "Open full portrait of " + profile.name}, img);
     img.addEventListener("error", () => {
-      img.replaceWith(make("div", {class: "portrait portrait-placeholder"}, "Photo unavailable"));
+      photoLink.replaceWith(make("div", {class: "portrait portrait-placeholder"}, "Photo unavailable"));
     });
-    return img;
+    return photoLink;
   }
   function home() {
     container.append(make("section", {class: "hero", id: "top"}, [

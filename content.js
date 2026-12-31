@@ -10,7 +10,7 @@ window.SITE_CONTENT = {
     "name": "Showmee Zhou",
     "affiliation": "University of Rochester · Mathematics (Honors) & Physics",
     "introduction": "I am an undergraduate at the University of Rochester studying mathematics and physics, with a minor in philosophy. My mathematical interests center on geometric structures, particularly in differential geometry, algebraic and differential topology, mathematical physics, and geometric machine learning.\n\nBeyond mathematics and physics, I enjoy exploring philosophy and psychology. In my free time, I like spending time with friends, watching movies, playing the saxophone, and playing tennis.",
-    "photo": "assets/profile.webp",
+    "photo": "assets/profile.jpeg",
     "email": "zzhou69@u.rochester.edu",
     "github": "",
     "cv": "assets/Math_CV.pdf"
