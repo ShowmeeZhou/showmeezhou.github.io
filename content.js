@@ -18,7 +18,7 @@ window.SITE_CONTENT = {
   "papersAndTalks": [
     {
       "id": "talagrand-time-series",
-      "title": "Talagrand Inequality and Time Series Imputation",
+      "title": "Talagrand Inequality and Time Series Imputation (published)",
       "type": "Published paper",
       "href": "https://math.colgate.edu/~integers/aap4/aap4.pdf",
       "doi": "https://doi.org/10.5281/zenodo.23017789",
