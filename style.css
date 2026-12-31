@@ -296,6 +296,7 @@ h1 { font-size: clamp(36px, 5vw, 48px); letter-spacing: -.032em; }
 
 /* Quiet mathematical line drawings in the outer margins. */
 @media (min-width: 820px) {
+  body[data-page="home"] { overflow-x: clip; }
   body[data-page="home"] main { isolation: isolate; }
   body[data-page="home"] :is(.hero, .index-section) { position: relative; }
   body[data-page="home"] :is(.hero, .index-section)::before,
@@ -303,7 +304,7 @@ h1 { font-size: clamp(36px, 5vw, 48px); letter-spacing: -.032em; }
     content: "";
     position: absolute;
     --drawing-base: clamp(0px, calc((100vw - 1040px) / 2), 220px);
-    --drawing-width: clamp(380px, 45vw, 660px);
+    --drawing-width: clamp(320px, 38vw, 560px);
     width: var(--drawing-width);
     aspect-ratio: 6 / 5;
     background: var(--math-drawing, none) no-repeat center / contain;
@@ -312,20 +313,20 @@ h1 { font-size: clamp(36px, 5vw, 48px); letter-spacing: -.032em; }
     z-index: -1;
   }
   body[data-page="home"] :is(.hero, .index-section)::before {
-    right: calc(100% + 10px + var(--drawing-base) - var(--drawing-width));
+    right: calc(100% + 36px + var(--drawing-base) - var(--drawing-width));
     top: 25px;
   }
   body[data-page="home"] :is(.hero, .index-section)::after {
-    left: calc(100% + 10px + var(--drawing-base) - var(--drawing-width));
+    left: calc(100% + 36px + var(--drawing-base) - var(--drawing-width));
     bottom: 15px;
   }
   #top::after { --math-drawing: url("assets/illustrations/saddle.svg"); top: 50%; bottom: auto; transform: translateY(-50%); }
   #papers::before { --math-drawing: url("assets/illustrations/torus.svg"); top: 110px; }
-  #papers::after { --math-drawing: url("assets/illustrations/contours.svg"); bottom: 20%; }
-  #projects::after { --math-drawing: url("assets/illustrations/hyperbolic.svg"); }
+  #papers::after { --math-drawing: url("assets/illustrations/helix.svg"); bottom: 20%; }
+  #projects::after { --math-drawing: url("assets/illustrations/klein-bottle.svg"); }
   #notes::before { --math-drawing: url("assets/illustrations/sphere.svg"); top: 15%; }
   #notes::after { --math-drawing: url("assets/illustrations/saddle.svg"); bottom: 12%; }
-  #beyond-numbers::before { --math-drawing: url("assets/illustrations/contours.svg"); top: auto; bottom: 0; }
+  #beyond-numbers::before { --math-drawing: url("assets/illustrations/helix.svg"); top: auto; bottom: 0; }
   :root[data-theme="dark"] body[data-page="home"] :is(.hero, .index-section)::before,
   :root[data-theme="dark"] body[data-page="home"] :is(.hero, .index-section)::after { opacity: .25; }
 }
