@@ -17,7 +17,7 @@
   --background: #faf9f6;
   --ink: #242526;
   --muted: #62666a;
-  --accent: #5e7647;
+  --accent: #294d36;
   --line: #dedbd5;
   --soft: #f0eee9;
   --serif: Lora, Georgia, "Times New Roman", serif;
@@ -321,8 +321,8 @@ h1 { font-size: clamp(36px, 5vw, 48px); letter-spacing: -.032em; }
     bottom: 15px;
   }
   #top::after { --math-drawing: url("assets/illustrations/saddle.svg"); top: 50%; bottom: auto; transform: translateY(-50%); }
-  #papers::before { --math-drawing: url("assets/illustrations/torus.svg"); top: 110px; }
-  #papers::after { --math-drawing: url("assets/illustrations/helix.svg"); bottom: 20%; }
+  #papers::before { --math-drawing: url("assets/illustrations/torus.svg"); top: 20px; }
+  #papers::after { --math-drawing: url("assets/illustrations/helix.svg"); top: auto; bottom: 0; }
   #projects::after { --math-drawing: url("assets/illustrations/klein-bottle.svg"); }
   #notes::before { --math-drawing: url("assets/illustrations/sphere.svg"); top: 15%; }
   #notes::after { --math-drawing: url("assets/illustrations/saddle.svg"); bottom: 12%; }
