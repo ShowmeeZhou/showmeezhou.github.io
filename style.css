@@ -361,3 +361,22 @@ img.portrait { filter: saturate(.68); filter: url("assets/portrait-tone.svg#neut
   }
   .site-header .nav { justify-content: flex-end; }
 }
+
+/* Align academic note titles and their metadata on a shared baseline. */
+@media (min-width: 761px) {
+  #notes .note-main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: baseline;
+    column-gap: 24px;
+  }
+  #notes .note-main .entry-title { grid-column: 1; grid-row: 1; }
+  #notes .note-main .entry-info {
+    grid-column: 2;
+    grid-row: 1;
+    text-align: right;
+    margin-top: 0;
+    justify-self: end;
+  }
+  #notes .note-main .entry-description { grid-column: 1 / -1; }
+}
