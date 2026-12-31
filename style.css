@@ -342,3 +342,7 @@ h1 { font-size: clamp(36px, 5vw, 48px); letter-spacing: -.032em; }
 
 /* Muted, neutral portrait tones; retain the unmodified source photograph. */
 img.portrait { filter: saturate(.68); filter: url("assets/portrait-tone.svg#neutral"); }
+
+/* Slightly softer greens in the academic reading sections. */
+#papers, #notes { --accent: #487451; }
+:root[data-theme="dark"] :is(#papers, #notes) { --accent: #afc39a; }
