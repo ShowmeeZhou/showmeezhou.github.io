@@ -55,7 +55,7 @@
   ]));
   const profileLinks = () => {
     const result = [];
-    if (profile.email) result.push(link("Email", "mailto:" + profile.email));
+    if (profile.email) result.push(link(profile.email, "mailto:" + profile.email));
     if (profile.github) result.push(link("GitHub", profile.github));
     if (profile.cv) result.push(cvLink());
     return result;
