@@ -22,7 +22,6 @@
   const link = (title, href, klass = "") => make("a", {href, class: klass}, title);
   const para = (text, klass = "") => make("p", {class: klass}, text);
   const cvLink = (klass = "") => make("a", {href: profile.cv, target: "_blank", rel: "noopener", class: klass}, "CV");
-  const download = (title, href) => make("a", {href, download: href.split("/").pop(), class: "button-link"}, title);
   const container = document.querySelector("main");
   document.title = profile.name;
 
@@ -118,8 +117,7 @@
     const external = /^https?:\/\//i.test(item.href);
     const actions = [
       make("a", {href: item.href, target: "_blank", rel: "noopener", class: "note-option", "aria-label": "Preview " + item.title}, external ? "[Read paper]" : "[Preview]"),
-      !external ? make("a", {href: item.href, download: item.href.split("/").pop(), class: "note-option", "aria-label": "Download " + item.title}, "[Download]") : null,
-      item.editable ? make("a", {href: item.editable, download: item.editable.split("/").pop(), class: "note-option", "aria-label": "Download editable Word document for " + item.title}, "[Word]") : null,
+      item.editable ? make("a", {href: item.editable, target: "_blank", rel: "noopener", class: "note-option", "aria-label": "Word document for " + item.title}, "[Word]") : null,
       item.doi ? make("a", {href: item.doi, target: "_blank", rel: "noopener", class: "note-option", "aria-label": "DOI for " + item.title}, "[DOI]") : null
     ].filter(Boolean);
     return make("article", {class: "document-row", id: "work-" + item.id}, [
@@ -152,7 +150,6 @@
       ]) : null,
       item.link || item.slides ? make("div", {class: "entry-links"}, [
         item.slides ? make("a", {href: item.slides, target: "_blank", rel: "noopener", class: "entry-link"}, "View slides ↗") : null,
-        item.slides ? make("a", {href: item.slides, download: item.slides.split("/").pop(), class: "entry-link"}, "Download slides") : null,
         item.link ? link((item.linkLabel || "View") + " ↗", item.link, "entry-link") : null,
         item.preview ? link("First page", item.preview, "entry-link") : null,
         item.doi ? link("DOI", item.doi, "entry-link") : null
@@ -173,7 +170,7 @@
     const groups = new Map();
     originalItems.forEach((original, index) => {
       const file = typeof original === "string" ? {src: original} : original;
-      const caption = file.caption || "Original notes " + (index + 1);
+      const caption = file.caption || "Handwritten notes " + (index + 1);
       const pdf = file.kind === "pdf" || /\.pdf$/i.test(file.src);
       const group = file.group || (pdf ? "PDF scans" : "Photographs");
       if (!groups.has(group)) groups.set(group, []);
@@ -185,8 +182,7 @@
       return [
         pdfs.length ? make("div", {class: "original-pdf-list"}, pdfs.map(({file, caption}) =>
           make("div", {class: "original-pdf-row"}, [
-            make("a", {href: file.src, target: "_blank", rel: "noopener"}, caption + " (PDF)"),
-            make("a", {href: file.src, download: file.src.split("/").pop(), class: "note-option"}, "[Download]")
+            make("a", {href: file.src, target: "_blank", rel: "noopener"}, caption + " (PDF)")
           ])
         )) : null,
         images.length ? make("div", {class: "original-gallery"}, images.map(({file, caption}) =>
@@ -194,7 +190,7 @@
             make("a", {href: file.src, target: "_blank", rel: "noopener", "aria-label": "Enlarge " + caption}, [
               make("img", {src: file.src, alt: caption, loading: "lazy"})
             ]),
-            make("figcaption", {}, [caption, " · ", make("a", {href: file.src, download: file.src.split("/").pop()}, "Download")])
+            make("figcaption", {}, caption)
           ])
         )) : null
       ];
@@ -209,11 +205,11 @@
   function noteRow(item) {
     const panelId = "original-" + item.id;
     const panel = make("div", {id: panelId, class: "original-panel", hidden: "hidden"}, [
-      make("h4", {class: "original-title"}, "Original Notes"),
+      make("h4", {class: "original-title"}, "Handwritten Notes"),
       originalMaterial(item)
     ]);
-    const originalsToggle = make("button", {class: "note-option original-toggle", type: "button", "aria-expanded": "false", "aria-controls": panelId, "aria-label": "Original notes for " + item.title}, [
-      "[Original notes", make("span", {"aria-hidden": "true", class: "disclosure-arrow"}, "▾"), "]"
+    const originalsToggle = make("button", {class: "note-option original-toggle", type: "button", "aria-expanded": "false", "aria-controls": panelId, "aria-label": "Handwritten notes for " + item.title}, [
+      "[Handwritten notes]"
     ]);
     originalsToggle.addEventListener("click", () => {
       const open = originalsToggle.getAttribute("aria-expanded") !== "true";
@@ -227,8 +223,7 @@
         item.description ? para(item.description, "entry-description") : null
       ]),
       make("div", {class: "note-options", "aria-label": "Document options for " + item.title}, [
-        item.typeset ? make("a", {href: item.typeset, target: "_blank", rel: "noopener", class: "note-option", "aria-label": "Preview " + item.title + " (PDF)"}, "[Preview]") : null,
-        item.typeset ? make("a", {href: item.typeset, download: item.typeset.split("/").pop(), class: "note-option", "aria-label": "Download " + item.title + " (PDF)"}, "[Download]") : null,
+        item.typeset ? make("a", {href: item.typeset, target: "_blank", rel: "noopener", class: "note-option", "aria-label": "Typeset notes for " + item.title + " (PDF)"}, "[Typeset notes]") : null,
         originalsToggle
       ]),
       panel
