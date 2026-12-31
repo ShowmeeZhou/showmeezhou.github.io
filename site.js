@@ -86,16 +86,20 @@
         make("div", {class: "profile-links"}, profileLinks())
       ])
     ]));
-    container.append(indexSection("papers", "Papers & Talks",
-      data.papersAndTalks.length ? data.papersAndTalks.map(documentRow) : [para("Papers and talks will be added here.", "empty")]
-    ));
+    const researchWork = data.papersAndTalks.filter(item => !/^expository\b/i.test(item.type || ""));
+    const expositoryWork = data.papersAndTalks.filter(item => /^expository\b/i.test(item.type || ""));
+    container.append(indexSection("papers", "Papers & Talks", [
+      researchWork.length ? documentGroup("Research", researchWork) : null,
+      expositoryWork.length ? documentGroup("Expository", expositoryWork) : null,
+      !data.papersAndTalks.length ? para("Papers and talks will be added here.", "empty") : null
+    ]));
     container.append(indexSection("projects", "Projects", [
       data.projects.length ? group("Academic projects", data.projects) : null
     ]));
     const notes = [...data.notes].sort((a, b) => a.title.localeCompare(b.title, "en"));
     container.append(indexSection("notes", "Notes", notes.length ? notes.map(noteRow) : [para("Notes coming soon.", "empty")], "notes-list"));
     container.append(indexSection("beyond-numbers", "Beyond Numbers",
-      data.beyond.map(documentRow)
+      data.beyond.map(item => documentRow(item))
     ));
   }
   function indexSection(id, title, children, extraClass = "") {
@@ -104,7 +108,13 @@
       make("div", {class: ["entries", "index-entries", extraClass].filter(Boolean).join(" ")}, children)
     ]);
   }
-  function documentRow(item) {
+  function documentGroup(heading, items) {
+    return make("section", {class: "group paper-group"}, [
+      make("h3", {class: "group-heading"}, heading),
+      ...items.map(item => documentRow(item, "h4"))
+    ]);
+  }
+  function documentRow(item, headingLevel = "h3") {
     const external = /^https?:\/\//i.test(item.href);
     const actions = [
       make("a", {href: item.href, target: "_blank", rel: "noopener", class: "note-option", "aria-label": "Preview " + item.title}, external ? "[Read paper]" : "[Preview]"),
@@ -114,7 +124,7 @@
     ].filter(Boolean);
     return make("article", {class: "document-row", id: "work-" + item.id}, [
       make("div", {class: "document-main"}, [
-        make("h3", {class: "entry-title"}, [
+        make(headingLevel, {class: "entry-title"}, [
           make("a", {href: item.href, target: "_blank", rel: "noopener", class: "document-title"}, item.title)
         ]),
         item.credits ? para(item.credits, "document-credits") : null,
