@@ -661,6 +661,7 @@ window.SITE_CONTENT = {
       "title": "Fourier Analysis",
       "subject": "Analysis",
       "type": "Original notes",
+      "description": "Fourier series, Fourier transforms and their differentiation properties, convolution, Parseval’s and Plancherel’s theorems, the discrete Fourier transform, the wave equation, and the uncertainty principle.",
       "originals": [
         {
           "src": "assets/original-notes/fourier-analysis/pdf/convolution-parseval-plancherel-theorem.pdf",
@@ -705,6 +706,7 @@ window.SITE_CONTENT = {
       "title": "General Relativity",
       "subject": "Physics",
       "type": "Original notes",
+      "description": "Special relativity, Lorentz transformations, relativistic mechanics, differential-geometric preliminaries, the equivalence principle, and gravitational waves.",
       "course": "PHYS 231",
       "originals": [
         {
