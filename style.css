@@ -346,3 +346,9 @@ img.portrait { filter: saturate(.68); filter: url("assets/portrait-tone.svg#neut
 /* Slightly softer greens in the academic reading sections. */
 #papers, #notes { --accent: #3e6747; }
 :root[data-theme="dark"] :is(#papers, #notes) { --accent: #b6c9a1; }
+
+/* Let the texts in Papers & Talks and Beyond Numbers take precedence. */
+@media (min-width: 820px) {
+  body[data-page="home"] :is(#papers, #beyond-numbers)::before { opacity: .20; }
+  :root[data-theme="dark"] body[data-page="home"] :is(#papers, #beyond-numbers)::before { opacity: .25; }
+}
