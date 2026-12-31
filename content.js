@@ -2,7 +2,6 @@
  * All work is shown on a single scrollable homepage.
  * papersAndTalks: one entry for each actual paper or presentation, with its title and PDF/link.
  * projects: computational, independent-study and other academic projects.
- * labReports: physics lab reports under Projects & Reports.
  * notes: all lecture, exploratory and reading notes, in one flat list.
  * For original blackboard scans, add paths and captions to the note's originals array.
  */
@@ -10,7 +9,7 @@ window.SITE_CONTENT = {
   "profile": {
     "name": "Showmee Zhou",
     "affiliation": "University of Rochester · Mathematics (Honors) & Physics",
-    "introduction": "I am an undergraduate at the University of Rochester studying mathematics and physics, with a minor in philosophy. My mathematical interests center on geometric structures, particularly in differential geometry, algebraic and differential topology, mathematical physics, and geometric machine learning. Beyond mathematics and physics, I enjoy exploring philosophy and psychology. In my free time, I like spending time with friends, watching movies, playing the saxophone, and playing tennis.",
+    "introduction": "I am an undergraduate at the University of Rochester studying mathematics and physics, with a minor in philosophy. My mathematical interests center on geometric structures, particularly in differential geometry, algebraic and differential topology, mathematical physics, and geometric machine learning.\n\nBeyond mathematics and physics, I enjoy exploring philosophy and psychology. In my free time, I like spending time with friends, watching movies, playing the saxophone, and playing tennis.",
     "photo": "",
     "email": "zzhou69@u.rochester.edu",
     "github": "",
@@ -95,7 +94,6 @@ window.SITE_CONTENT = {
       "id": "numerical-pde"
     }
   ],
-  "labReports": [],
   "notes": [
     {
       "id": "multivariable-analysis",

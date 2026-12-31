@@ -4,7 +4,7 @@
   const profile = data.profile;
   const navigation = [
     ["papers", "Papers & Talks"],
-    ["projects", "Projects & Reports"],
+    ["projects", "Projects"],
     ["notes", "Notes"],
     ["beyond-numbers", "Beyond Numbers", true],
     ["cv", "CV", true]
@@ -82,16 +82,15 @@
       make("div", {}, [
         make("h1", {}, profile.name),
         profile.affiliation ? para(profile.affiliation, "affiliation") : null,
-        para(profile.introduction, "intro"),
+        ...profile.introduction.split(/\n\s*\n/).map(text => para(text, "intro")),
         make("div", {class: "profile-links"}, profileLinks())
       ])
     ]));
     container.append(indexSection("papers", "Papers & Talks",
       data.papersAndTalks.length ? data.papersAndTalks.map(documentRow) : [para("Papers and talks will be added here.", "empty")]
     ));
-    container.append(indexSection("projects", "Projects & Reports", [
-      data.projects.length ? group("Academic projects", data.projects) : null,
-      group("Physics lab reports", data.labReports, "Lab reports will be added here.")
+    container.append(indexSection("projects", "Projects", [
+      data.projects.length ? group("Academic projects", data.projects) : null
     ]));
     const notes = [...data.notes].sort((a, b) => a.title.localeCompare(b.title, "en"));
     container.append(indexSection("notes", "Notes", notes.length ? notes.map(noteRow) : [para("Notes coming soon.", "empty")], "notes-list"));
