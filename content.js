@@ -767,7 +767,7 @@ window.SITE_CONTENT = {
     },
     {
       "id": "beyond-language",
-      "title": "Philosophy of Language — Midterm Review",
+      "title": "Notes on the Philosophy of Language",
       "type": "Study guide",
       "href": "assets/beyond-numbers/Philosophy_of_Language_Midterm_Review.pdf",
       "pages": 54
