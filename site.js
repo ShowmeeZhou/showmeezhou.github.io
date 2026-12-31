@@ -96,7 +96,7 @@
     const notes = [...data.notes].sort((a, b) => a.title.localeCompare(b.title, "en"));
     container.append(indexSection("notes", "Notes", notes.length ? notes.map(noteRow) : [para("Notes coming soon.", "empty")], "notes-list"));
     container.append(indexSection("beyond-numbers", "Beyond Numbers",
-      data.beyond.length ? data.beyond.map(item => entry(item, "h3")) : [para("Updates coming soon.", "empty")]
+      data.beyond.map(item => entry(item, "h3"))
     ));
   }
   function indexSection(id, title, children, extraClass = "") {

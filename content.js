@@ -748,36 +748,7 @@ window.SITE_CONTENT = {
       ]
     }
   ],
-  "beyond": [
-    {
-      "title": "Philosophy",
-      "description": "I am interested in philosophical questions about language, logic, and the foundations of mathematics."
-    },
-    {
-      "title": "Society of Physics Students",
-      "type": "Outreach Chair",
-      "date": "2024–present"
-    },
-    {
-      "title": "Varsity Debate Union",
-      "type": "British Parliamentary Debater",
-      "date": "2024–present"
-    },
-    {
-      "title": "Club Tennis",
-      "type": "Social Chair",
-      "date": "2024–2025"
-    },
-    {
-      "title": "Medallion Leadership Program",
-      "description": "Level II completed.",
-      "date": "2026"
-    },
-    {
-      "title": "Photography",
-      "description": "Photographs will be added here."
-    }
-  ],
+  "beyond": [],
   "cvSections": [
     {
       "heading": "Education",
