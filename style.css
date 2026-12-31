@@ -338,11 +338,11 @@ h1 { font-size: clamp(36px, 5vw, 48px); letter-spacing: -.032em; }
 #papers .document-title,
 #papers .document-title:hover { text-decoration: none; }
 #papers .document-main .entry-title,
-#notes .note-main .entry-title { color: var(--accent); font-weight: 500; }
+#notes .note-main .entry-title { color: var(--accent); font-weight: 500; -webkit-text-stroke: .2px currentColor; }
 
 /* Muted, neutral portrait tones; retain the unmodified source photograph. */
 img.portrait { filter: saturate(.68); filter: url("assets/portrait-tone.svg#neutral"); }
 
 /* Slightly softer greens in the academic reading sections. */
-#papers, #notes { --accent: #487451; }
-:root[data-theme="dark"] :is(#papers, #notes) { --accent: #afc39a; }
+#papers, #notes { --accent: #3e6747; }
+:root[data-theme="dark"] :is(#papers, #notes) { --accent: #b6c9a1; }
