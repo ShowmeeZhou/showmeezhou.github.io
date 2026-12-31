@@ -308,7 +308,7 @@ h1 { font-size: clamp(36px, 5vw, 48px); letter-spacing: -.032em; }
     width: var(--drawing-width);
     aspect-ratio: 6 / 5;
     background: var(--math-drawing, none) no-repeat center / contain;
-    opacity: .19;
+    opacity: .28;
     pointer-events: none;
     z-index: -1;
   }
@@ -328,5 +328,5 @@ h1 { font-size: clamp(36px, 5vw, 48px); letter-spacing: -.032em; }
   #notes::after { --math-drawing: url("assets/illustrations/saddle.svg"); bottom: 12%; }
   #beyond-numbers::before { --math-drawing: url("assets/illustrations/helix.svg"); top: auto; bottom: 0; }
   :root[data-theme="dark"] body[data-page="home"] :is(.hero, .index-section)::before,
-  :root[data-theme="dark"] body[data-page="home"] :is(.hero, .index-section)::after { opacity: .25; }
+  :root[data-theme="dark"] body[data-page="home"] :is(.hero, .index-section)::after { opacity: .35; }
 }
