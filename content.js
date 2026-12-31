@@ -657,55 +657,10 @@ window.SITE_CONTENT = {
       "course": "PHYS 237"
     },
     {
-      "id": "fourier-analysis",
-      "title": "Fourier Analysis",
-      "subject": "Analysis",
-      "type": "Original notes",
-      "description": "Fourier series, Fourier transforms and their differentiation properties, convolution, Parseval’s and Plancherel’s theorems, the discrete Fourier transform, the wave equation, and the uncertainty principle.",
-      "originals": [
-        {
-          "src": "assets/original-notes/fourier-analysis/pdf/convolution-parseval-plancherel-theorem.pdf",
-          "caption": "Convolution & Parseval & Plancherel Theorem",
-          "kind": "pdf",
-          "group": "PDF scans"
-        },
-        {
-          "src": "assets/original-notes/fourier-analysis/pdf/derivation-of-wave-equation-and-its-solution.pdf",
-          "caption": "Derivation of wave equation and its solution",
-          "kind": "pdf",
-          "group": "PDF scans"
-        },
-        {
-          "src": "assets/original-notes/fourier-analysis/pdf/discrete-fourier-transform.pdf",
-          "caption": "Discrete Fourier Transform",
-          "kind": "pdf",
-          "group": "PDF scans"
-        },
-        {
-          "src": "assets/original-notes/fourier-analysis/pdf/fourier-series.pdf",
-          "caption": "Fourier series",
-          "kind": "pdf",
-          "group": "PDF scans"
-        },
-        {
-          "src": "assets/original-notes/fourier-analysis/pdf/fourier-transform-derivatives.pdf",
-          "caption": "Fourier transform & derivatives",
-          "kind": "pdf",
-          "group": "PDF scans"
-        },
-        {
-          "src": "assets/original-notes/fourier-analysis/pdf/heisenberg-up-derivation.pdf",
-          "caption": "Heisenberg UP Derivation",
-          "kind": "pdf",
-          "group": "PDF scans"
-        }
-      ]
-    },
-    {
       "id": "general-relativity",
       "title": "General Relativity",
       "subject": "Physics",
-      "type": "Original notes",
+      "type": "Lecture notes",
       "description": "Special relativity, Lorentz transformations, relativistic mechanics, differential-geometric preliminaries, the equivalence principle, and gravitational waves.",
       "course": "PHYS 231",
       "originals": [
@@ -745,7 +700,9 @@ window.SITE_CONTENT = {
           "kind": "pdf",
           "group": "PDF scans"
         }
-      ]
+      ],
+      "pages": 35,
+      "typeset": "assets/papers/General_Relativity.pdf"
     }
   ],
   "beyond": [

@@ -322,7 +322,6 @@ h1 { font-size: clamp(36px, 5vw, 48px); letter-spacing: -.032em; }
   }
   #top::after { --math-drawing: url("assets/illustrations/saddle.svg"); top: 50%; bottom: auto; transform: translateY(-50%); }
   #papers::before { --math-drawing: url("assets/illustrations/torus.svg"); top: 20px; }
-  #papers::after { --math-drawing: url("assets/illustrations/helix.svg"); top: auto; bottom: 0; }
   #projects::after { --math-drawing: url("assets/illustrations/klein-bottle.svg"); }
   #notes::before { --math-drawing: url("assets/illustrations/sphere.svg"); top: 15%; }
   #notes::after { --math-drawing: url("assets/illustrations/saddle.svg"); bottom: 12%; }
