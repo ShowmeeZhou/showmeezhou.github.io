@@ -696,13 +696,6 @@ window.SITE_CONTENT = {
   ],
   "beyond": [
     {
-      "id": "beyond-school-of-athens",
-      "title": "The School of Athens: Identification of Figures",
-      "type": "Annotated artwork",
-      "href": "assets/beyond-numbers/The_School_of_Athens_Identification.jpg",
-      "details": "Raphael · 26 identified figures and architectural details"
-    },
-    {
       "id": "beyond-kant",
       "title": "Kant Study Guide",
       "type": "Study guide",
