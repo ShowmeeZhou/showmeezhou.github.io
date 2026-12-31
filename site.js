@@ -95,7 +95,7 @@
     const notes = [...data.notes].sort((a, b) => a.title.localeCompare(b.title, "en"));
     container.append(indexSection("notes", "Notes", notes.length ? notes.map(noteRow) : [para("Notes coming soon.", "empty")], "notes-list"));
     container.append(indexSection("beyond-numbers", "Beyond Numbers",
-      data.beyond.map(item => entry(item, "h3"))
+      data.beyond.map(documentRow)
     ));
   }
   function indexSection(id, title, children, extraClass = "") {
@@ -109,6 +109,7 @@
     const actions = [
       make("a", {href: item.href, target: "_blank", rel: "noopener", class: "note-option", "aria-label": "Preview " + item.title}, external ? "[Read paper]" : "[Preview]"),
       !external ? make("a", {href: item.href, download: item.href.split("/").pop(), class: "note-option", "aria-label": "Download " + item.title}, "[Download]") : null,
+      item.editable ? make("a", {href: item.editable, download: item.editable.split("/").pop(), class: "note-option", "aria-label": "Download editable Word document for " + item.title}, "[Word]") : null,
       item.doi ? make("a", {href: item.doi, target: "_blank", rel: "noopener", class: "note-option", "aria-label": "DOI for " + item.title}, "[DOI]") : null
     ].filter(Boolean);
     return make("article", {class: "document-row", id: "work-" + item.id}, [

@@ -748,7 +748,53 @@ window.SITE_CONTENT = {
       ]
     }
   ],
-  "beyond": [],
+  "beyond": [
+    {
+      "id": "beyond-school-of-athens",
+      "title": "The School of Athens: Identification of Figures",
+      "type": "Annotated artwork",
+      "href": "assets/beyond-numbers/The_School_of_Athens_Identification.jpg",
+      "details": "Raphael · 26 identified figures and architectural details"
+    },
+    {
+      "id": "beyond-kant",
+      "title": "Kant Study Guide",
+      "type": "Study guide",
+      "href": "assets/beyond-numbers/Kant_Study_Guide.pdf",
+      "editable": "assets/beyond-numbers/Kant_Study_Guide.docx",
+      "details": "Inaugural Dissertation and Critique of Pure Reason",
+      "pages": 19
+    },
+    {
+      "id": "beyond-language",
+      "title": "Philosophy of Language — Midterm Review",
+      "type": "Study guide",
+      "href": "assets/beyond-numbers/Philosophy_of_Language_Midterm_Review.pdf",
+      "pages": 54
+    },
+    {
+      "id": "beyond-error-theory",
+      "title": "The Road to Error Theory",
+      "type": "Essay",
+      "href": "assets/beyond-numbers/The_Road_to_Error_Theory.pdf",
+      "pages": 11
+    },
+    {
+      "id": "beyond-modal-argument",
+      "title": "On the Logical Asymmetry Between the Modal Ontological Argument and Its Reverse",
+      "type": "Expository paper",
+      "href": "assets/beyond-numbers/On_the_Logical_Asymmetry_Between_the_Modal_Ontological_Argument_and_Its_Reverse.pdf",
+      "pages": 15
+    },
+    {
+      "id": "beyond-religiosity",
+      "title": "Religiosity and Depression",
+      "type": "Extended essay",
+      "href": "assets/beyond-numbers/Religiosity_and_Depression.pdf",
+      "details": "To What Extent Does Religiosity Prevent the Development of Depression? · 2024",
+      "pages": 21
+    }
+  ],
   "cvSections": [
     {
       "heading": "Education",
